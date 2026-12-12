@@ -14,7 +14,7 @@ resource "aws_lambda_function" "demo" {
   # handler.py reads REQUIRED_BUCKET, while Terraform configures REQUIRED_BUKET.
   environment {
     variables = {
-      REQUIRED_BUKET = "self-healing-demo"
+      REQUIRED_BUCKET = "self-healing-demo"
     }
   }
 
